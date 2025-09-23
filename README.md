@@ -1,11 +1,11 @@
 <h1 align="center"> Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">, I'm Abd El-Rahman Ahmed</h1>
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Computer%20Engineering%20Student;Aspiring%20AI%20Security%20Engineer&font=Fire%20Code&center=true&width=500&height=45&color=FF5722&vCenter=true&size=30"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Computer%20Engineering%20Graduate;Aspiring%20AI%20Security%20Engineer&font=Fire%20Code&center=true&width=500&height=45&color=FF5722&vCenter=true&size=30"></a>
 </p> 
 <!--
 <h3 align="center">Aspiring%20Ai%20security%20engineer | Former Intern at Samsung Electronics Egypt</h3>
 -->
-<p>Computer engineering undergraduate passionate about AI, machine learning, and cybersecurity. Skilled in Python, Java, C++, Linux, and networking, with hands-on experience in deep learning, computer vision, and cybersecurity practices. A quick learner and CTF player with strong problem-solving, analytical, and teamwork skills, aspiring to become an AI Security Engineer.</p>
+<p>Computer Engineering graduate with First-Class Honours (Excellent with Highest Distinction), passionate about AI, machine learning, and cybersecurity. Skilled in Python, Java, C++, Linux, and networking. Hands-on experience in deep learning, computer vision, and cybersecurity. Quick learner and active CTF participant with strong problem-solving and teamwork abilities. Aspiring AI Security Engineer.</p>
 
 - 🌱 I’m currently learning Computer Vision  
 - 📫 How to reach me: **abdelrahmanabdrabo123@gmail.com**
